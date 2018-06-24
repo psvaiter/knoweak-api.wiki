@@ -16,6 +16,12 @@ Create the app on your Heroku account and push the source code.
 > git push heroku master
 ```
 
+Test your app trying to `GET /version`.
+```
+> curl https://your-app-name.herokuapp.com/version
+```
+
+
 ### Add a MySQL database server add-on of your choice
 
 Here I chose JawsDB Kitefin plan.
@@ -56,5 +62,5 @@ On Linux you can just omit the Procfile provided as argument and it'll use the d
 
 Now you should be able to make a request to `localhost` on the port defined in the corresponding Procfile.
 ```
-GET http://localhost:8000/version
+> curl http://localhost:8000/version
 ```
