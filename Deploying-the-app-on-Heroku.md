@@ -33,6 +33,8 @@ DB_PASSWORD=
 DB_NAME=
 ```
 
+You can use MySQL Workbench or other client to connect to the server and deploy your database schema.
+
 _The JawsDB Kitefin is free plan that provides an instance with shared resources. In this limited version you'll have only one database with 5MB of storage available and you'll not be able to alter the name of the database (schema)._
 
 > Note: if JawsDB updates its host you'll have to manually update `DB_HOST` config var.
